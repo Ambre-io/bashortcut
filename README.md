@@ -36,6 +36,15 @@ git clone https://github.com/Ambre-io/bashortcut.git
 sh setup.sh
 ```
 
+### 🪟 **Windows (Git Bash)**
+
+Installs the aliases only. The other scripts are for Linux.
+
+```bash
+bash setup-win.sh    # install
+bash cleanup-win.sh  # remove
+```
+
 ### ⬇️ **Update**
 
 ```bash
